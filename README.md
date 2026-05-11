@@ -1,7 +1,5 @@
 # Microinterface — Impacto de Limite por Clusters de Risco
 
-Atividade ponderada de microinterface em p5.js (módulo CCMD6, projeto Banco PAN).
-
 ## Como rodar
 
 Abrir o `index.html` no navegador.
